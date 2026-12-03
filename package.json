@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/playwright",
-    "version": "1.4.148",
+    "version": "1.4.149",
     "private": true,
     "description": "Playwright service",
     "keywords": [
