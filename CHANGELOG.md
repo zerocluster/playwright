@@ -1,5 +1,21 @@
 # Changelog
 
+### v1.5.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [acd0d6d](https://github.com/zerocluster/playwright/commit/acd0d6d); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app startup hooks to afterStart (● [9379d62](https://github.com/zerocluster/playwright/commit/9379d62); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [204ef48](https://github.com/zerocluster/playwright/commit/204ef48), [f932c83](https://github.com/zerocluster/playwright/commit/f932c83); 👬 zdm)
+
+Compare with the previous release: [v1.4.150...v1.5.0](https://github.com/zerocluster/playwright/compare/v1.4.150...v1.5.0)
+
 ### v1.4.150 (2026-12-04)
 
 **Other changes**:
