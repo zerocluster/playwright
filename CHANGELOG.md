@@ -1,5 +1,15 @@
 # Changelog
 
+### v1.5.1 (2026-12-10)
+
+**Other changes**:
+
+- build(deps): remove nginx optional dependency (● [6d82333](https://github.com/zerocluster/playwright/commit/6d82333); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [71f66b4](https://github.com/zerocluster/playwright/commit/71f66b4); 👬 zdm)
+
+Compare with the previous release: [v1.5.0...v1.5.1](https://github.com/zerocluster/playwright/compare/v1.5.0...v1.5.1)
+
 ### v1.5.0 (2026-12-05)
 
 **New features**:
