@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.5.4 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [f4a00ef](https://github.com/zerocluster/playwright/commit/f4a00ef); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [0855ec9](https://github.com/zerocluster/playwright/commit/0855ec9); 👬 zdm)
+
+Compare with the previous release: [v1.5.3...v1.5.4](https://github.com/zerocluster/playwright/compare/v1.5.3...v1.5.4)
+
 ### v1.5.3 (2026-12-11)
 
 **Other changes**:
