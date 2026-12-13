@@ -3,8 +3,10 @@ dependencies:
 
 environments:
   default:
-    components:
+    requiredComponents:
       playwright: true
+
+    components: ~
 
 defaultEnvironmentName: default
 
