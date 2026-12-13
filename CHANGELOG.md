@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.5.5 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [f58e5eb](https://github.com/zerocluster/playwright/commit/f58e5eb); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [a917b9e](https://github.com/zerocluster/playwright/commit/a917b9e); 👬 zdm)
+
+Compare with the previous release: [v1.5.4...v1.5.5](https://github.com/zerocluster/playwright/compare/v1.5.4...v1.5.5)
+
 ### v1.5.4 (2026-12-12)
 
 **Code refactoring**:
