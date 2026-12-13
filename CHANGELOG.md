@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.5.6 (2026-12-13)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [82e7ab7](https://github.com/zerocluster/playwright/commit/82e7ab7); 👬 zdm)
+
+Compare with the previous release: [v1.5.5...v1.5.6](https://github.com/zerocluster/playwright/compare/v1.5.5...v1.5.6)
+
 ### v1.5.5 (2026-12-13)
 
 **Code refactoring**:
