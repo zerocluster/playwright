@@ -1,5 +1,25 @@
 # Changelog
 
+### v1.6.0 (2026-12-16)
+
+**New features**:
+
+- \[MINOR] feat: register playwright service with cluster metadata (● [f6a49be](https://github.com/zerocluster/playwright/commit/f6a49be); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use serviceDiscovery to add the playwright service (● [f423b7d](https://github.com/zerocluster/playwright/commit/f423b7d); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename nginx configuration to proxy (● [2b32e4c](https://github.com/zerocluster/playwright/commit/2b32e4c); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [a5c14e3](https://github.com/zerocluster/playwright/commit/a5c14e3); 👬 zdm)
+
+Compare with the previous release: [v1.5.8...v1.6.0](https://github.com/zerocluster/playwright/compare/v1.5.8...v1.6.0)
+
 ### v1.5.8 (2026-12-14)
 
 **Other changes**:
