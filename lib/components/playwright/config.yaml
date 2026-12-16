@@ -6,7 +6,7 @@ config:
   port: 80
   chromePath: /chrome
 
-  nginx:
+  proxy:
     enabled: true
     port: ~
     serverNames: ~
