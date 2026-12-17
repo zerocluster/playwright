@@ -1,5 +1,23 @@
 # Changelog
 
+### v1.6.1 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix proxy config (● [a208fbb](https://github.com/zerocluster/playwright/commit/a208fbb); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: proxy upstreamPort removed (● [3a31866](https://github.com/zerocluster/playwright/commit/3a31866); 👬 zdm)
+
+**Other changes**:
+
+- build(deps): add cluster optional dependency (● [eee7428](https://github.com/zerocluster/playwright/commit/eee7428); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [54df8ea](https://github.com/zerocluster/playwright/commit/54df8ea); 👬 zdm)
+
+Compare with the previous release: [v1.6.0...v1.6.1](https://github.com/zerocluster/playwright/compare/v1.6.0...v1.6.1)
+
 ### v1.6.0 (2026-12-16)
 
 **New features**:
