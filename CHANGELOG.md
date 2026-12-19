@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.6.3 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [1ae20b0](https://github.com/zerocluster/playwright/commit/1ae20b0); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [05d88e1](https://github.com/zerocluster/playwright/commit/05d88e1), [f9a8f20](https://github.com/zerocluster/playwright/commit/f9a8f20); 👬 zdm)
+
+Compare with the previous release: [v1.6.2...v1.6.3](https://github.com/zerocluster/playwright/compare/v1.6.2...v1.6.3)
+
 ### v1.6.2 (2026-12-18)
 
 **Other changes**:
