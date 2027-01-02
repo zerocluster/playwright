@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.6.9 (2027-01-02)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [f4015ec](https://github.com/zerocluster/playwright/commit/f4015ec); 👬 zdm)
+
+Compare with the previous release: [v1.6.8...v1.6.9](https://github.com/zerocluster/playwright/compare/v1.6.8...v1.6.9)
+
 ### v1.6.8 (2026-12-31)
 
 **Other changes**:
